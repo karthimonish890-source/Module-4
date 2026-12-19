@@ -12,16 +12,19 @@ To write a Python program that merges **two dictionaries** and combines their ke
 ## 🧾 Program
 ```
 
-d1 = {'a': 10, 'b': 20}
-d2 = {'c': 30, 'd': 40}
 
-d1.update(d2)
+dict1 = {'a': 10, 'b': 20}
+dict2 = {'c': 30, 'd': 40}
 
-print("Merged dictionary:", d1)
+dict3 = {**dict1, **dict2}
+
+print("Merged dictionary:", dict3)
+
 ```
 ## Output
 
-<img width="321" height="75" alt="Screenshot 2026-12-18 222629" src="https://github.com/user-attachments/assets/8c615f9d-3197-4cbe-bff7-e4645b791039" />
+<img width="686" height="25" alt="Screenshot 2026-12-19 104901" src="https://github.com/user-attachments/assets/bf1728ad-c9f1-40e6-9d0c-f7583a78ab75" />
+
 
 ## Result
 Thus, the Python program was executed successfully, and the expected output was obtained.
